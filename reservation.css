@@ -6,6 +6,16 @@ body {
 }
 
 /* Header */
+.navigation {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+nav a {
+    margin-right: 20px;
+}
 header {
     color: white;
     text-align: center;
